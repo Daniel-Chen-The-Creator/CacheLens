@@ -57,3 +57,14 @@ make report PYTHON=build/report-env/bin/python
 ```
 
 For a stable PDF timestamp, set `SOURCE_DATE_EPOCH` to a fixed Unix timestamp when building. By default the script uses the modification time of `results/sweep.csv`.
+
+## README preview
+
+The [preview](images/report.png) is a full-page rendering of the PDF at twice its display width. To refresh it after changing the report, use the environment above.
+
+```sh
+build/report-env/bin/python -m pip install PyMuPDF==1.26.6
+build/report-env/bin/python tools/preview.py
+```
+
+The preview script adds a light blue border outside the page and leaves the PDF unchanged.
